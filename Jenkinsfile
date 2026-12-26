@@ -9,9 +9,9 @@ pipeline {
 
     environment {
         // Replace these four placeholder values (inside the quotes only)
-        GITHUB_REPOSITORY_URL   = 'GITHUB_REPOSITORY_URL'
-        DOCKERHUB_USERNAME      = 'DOCKERHUB_USERNAME'
-        DOCKERHUB_REPOSITORY    = 'DOCKERHUB_REPOSITORY'
+        GITHUB_REPOSITORY_URL   = 'https://github.com/Shaheenshoukath/Project_Company_website.git'
+        DOCKERHUB_USERNAME      = 'shaheenshoukath'
+        DOCKERHUB_REPOSITORY    = 'company-website'
         DOCKERHUB_CREDENTIAL_ID = 'DOCKERHUB_CREDENTIAL_ID'
 
         IMAGE_NAME     = "${DOCKERHUB_USERNAME}/${DOCKERHUB_REPOSITORY}"
